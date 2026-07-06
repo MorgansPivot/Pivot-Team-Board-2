@@ -1,0 +1,27 @@
+{
+  "data": [
+    {
+      "account": "4D Path",
+      "code": "644",
+      "status": "active",
+      "roles": [
+        {
+          "role": "Executive",
+          "members": [
+            { "n": "Deanna Stallsmith", "t": "Employee" },
+            { "n": "Kate Karas", "t": "Employee" }
+          ]
+        }
+      ],
+      "n": 7
+    }
+    // ... add the rest of your account objects here ...
+  ],
+  "summary": {
+    "accounts": 63,
+    "people": 116,
+    "active": 51,
+    "dormant": 11,
+    "supreme": 1
+  }
+}
